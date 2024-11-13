@@ -10,6 +10,7 @@ import rir_generator as rir
 import scipy.signal as sig
 import torch
 
+
 output_dir = "figures"
 if not os.path.exists(output_dir):
     os.makedirs(output_dir)
